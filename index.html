@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="es"><head><meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-LaqU8ZFGPAKAYA/8Ec3RVj8HX0edWZ9H+Nw4tjLLWL4=' 'sha256-ZFjl9nqmfLKVM/ipb2qoeuWx5C1+o+v18aCiUh/9IhA='; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; media-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-LaqU8ZFGPAKAYA/8Ec3RVj8HX0edWZ9H+Nw4tjLLWL4=' 'sha256-km3vwd0hsW+9y9y1HLDqCWe2G8nlhcmQj01YK932v9E='; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; media-src 'self'; connect-src 'self' https://redline-audioworks.moonbase.sh; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="robots" content="noindex,nofollow">
 <title>MC-1, de Redline Audioworks</title>
@@ -67,7 +67,9 @@ kbd{font:700 13px "JetBrains Mono",monospace;border:1px solid #5b4a2c;border-bot
 .no{background:var(--red);color:#fff;padding-bottom:140px}.no article{position:sticky;background:#a92c0e;border:1px solid #fff3;border-radius:18px;padding:44px clamp(22px,5vw,64px);margin-top:26px;box-shadow:0 -14px 40px #0004;min-height:230px;display:flex;flex-direction:column;justify-content:center}.no article:nth-of-type(1){top:90px}.no article:nth-of-type(2){top:112px;background:#8c2309}.no article:nth-of-type(3){top:134px;background:#6e1a06}.no h3{font:800 clamp(28px,4.6vw,56px)/1.05 Archivo;font-stretch:110%;margin-bottom:12px}.no p{font-size:19px}
 #datos h2{font-size:clamp(30px,3.4vw,44px)}table{border-collapse:collapse;width:100%;margin-top:30px}td{border-top:1px solid #0004;padding:12px 0;vertical-align:top}td:first-child{font-weight:700;width:34%;padding-right:16px}
 details{border-top:1px solid #0004}summary{cursor:pointer;font-weight:700;font-size:18px;padding:16px 0}details p{padding-bottom:18px}
-#pronto{text-align:center;overflow:hidden;padding:150px 0}#pronto .lead{margin:18px auto 0}#pronto .cta{justify-content:center;margin:28px 0 14px}#pronto .fine{margin:0 auto}#mark{width:min(420px,70vw);margin:0 auto 44px;fill:none;stroke:var(--red);stroke-width:14;overflow:visible}#mark .f{fill:var(--red);stroke:none;opacity:var(--fill,0)}#mark .d{stroke-dasharray:1;stroke-dashoffset:calc(1 - var(--draw,0))}
+#pronto{text-align:center;overflow:hidden;padding:150px 0}#pronto .lead{margin:18px auto 0}#pronto .cta{justify-content:center;margin:28px 0 14px}#pronto .cta[hidden]{display:none}
+#correo{min-height:48px;width:min(320px,100%);padding:0 16px;border:1px solid #6b6252;border-radius:6px;background:#1b1815;color:var(--cream);font:500 16px Archivo,Arial,sans-serif}#correo::placeholder{color:var(--mut);opacity:1}#correo:focus-visible{outline:2px solid var(--amb);outline-offset:2px}
+#avmsg{margin:0 auto 34px;font-size:15px;color:var(--mut)}#pronto .fine{margin:0 auto}#mark{width:min(420px,70vw);margin:0 auto 44px;fill:none;stroke:var(--red);stroke-width:14;overflow:visible}#mark .f{fill:var(--red);stroke:none;opacity:var(--fill,0)}#mark .d{stroke-dasharray:1;stroke-dashoffset:calc(1 - var(--draw,0))}
 footer{background:#000;color:var(--mut);font-size:14px;padding:26px 0}
 /* reveal on scroll, only when script runs and motion is welcome */
 .mo .rv{opacity:0;transform:translateY(46px);transition:opacity .9s var(--ease),transform 1.1s var(--ease);transition-delay:calc(var(--i,0)*90ms)}.mo .rv.in{opacity:1;transform:none}
@@ -103,7 +105,7 @@ header nav{display:flex;gap:22px}
 
 <section class="alu" id="datos"><div class="w two" style="align-items:start"><div class="rv"><h2>Especificaciones</h2><table><tbody id="tab"></tbody></table></div><div class="rv"><h2>Preguntas</h2><div style="margin-top:30px" id="faq"></div></div></div></section>
 
-<section id="pronto"><div class="w"><svg id="mark" viewBox="101 225 1780 580" aria-hidden="true"><g class="d"><use href="#rl"/><circle pathLength="1" cx="899" cy="660" r="145"/><use href="#rl" transform="rotate(180 991 515)"/></g><g class="f"><use href="#rl"/><circle cx="899" cy="660" r="145"/><use href="#rl" transform="rotate(180 991 515)"/></g></svg><h2 class="rv">MC‑1 está en beta.</h2><p class="lead rv">Sale pronto. Escríbenos y te avisamos el día que salga.</p><div class="cta rv"><a class="key r led mag" href="mailto:rec.redline@gmail.com?subject=Av%C3%ADsame%20cuando%20salga%20MC-1">Avísame cuando salga</a></div><div class="links"><a href="mailto:rec.redline@gmail.com?subject=Soporte%20MC-1&amp;body=Versi%C3%B3n%20de%20MC-1%3A%0ADAW%3A%0AMac%20o%20Windows%3A%0AFrecuencia%20de%20muestreo%3A%0AQu%C3%A9%20pas%C3%B3%3A%0A">Soporte</a><a class="ig" href="https://www.instagram.com/redlineaudioworks/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle class="p" cx="17.2" cy="6.8" r="1.1"/></svg>@redlineaudioworks</a></div></div></section>
+<section id="pronto"><div class="w"><svg id="mark" viewBox="101 225 1780 580" aria-hidden="true"><g class="d"><use href="#rl"/><circle pathLength="1" cx="899" cy="660" r="145"/><use href="#rl" transform="rotate(180 991 515)"/></g><g class="f"><use href="#rl"/><circle cx="899" cy="660" r="145"/><use href="#rl" transform="rotate(180 991 515)"/></g></svg><h2 class="rv">MC‑1 está en beta.</h2><p class="lead rv">Sale pronto. Deja tu correo y te avisamos el día que salga.</p><form id="avisa" class="cta rv"><input id="correo" type="email" required autocomplete="email" maxlength="200" aria-label="Tu correo" placeholder="Tu correo"><button class="key r">Avísame cuando salga</button></form><p id="avmsg" role="status">Noticias y ofertas de MC‑1. Puedes darte de baja cuando quieras.</p><div class="links"><a href="mailto:rec.redline@gmail.com?subject=Soporte%20MC-1&amp;body=Versi%C3%B3n%20de%20MC-1%3A%0ADAW%3A%0AMac%20o%20Windows%3A%0AFrecuencia%20de%20muestreo%3A%0AQu%C3%A9%20pas%C3%B3%3A%0A">Soporte</a><a href="privacidad/">Aviso de privacidad</a><a class="ig" href="https://www.instagram.com/redlineaudioworks/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle class="p" cx="17.2" cy="6.8" r="1.1"/></svg>@redlineaudioworks</a></div></div></section>
 </main><footer><div class="w">© 2026 Redline Audioworks. Los nombres de otros productos son de sus dueños.</div></footer>
 <script>// medido en la canción de la página (DRIVE): python3, a partir de A.wav y de las tomas de MC1-video/lanzamiento
 window.WEB={"a": 88, "b": 90, "say": ["Yo empezaría por aquí: sobran 3.6 dB en 30 Hz. Nada suena más fuerte que 1:15 (coro).", "Busca el aire en 1:05 (verso). No vuelve a llegar tan arriba. Sobran 3.6 dB en 30 Hz. Eso va primero.", "En 0:08 (verso) se abre: 8.6 dB de golpe. Lo que más pesa: sobran 3.6 dB en 30 Hz."], "wave": [96, 55, 37, 28, 13, 41, 84, 41, 84, 61, 28, 9, 9, 80, 58, 24, 26, 7, 9, 25, 7, 64, 65, 45, 20, 19, 67, 66, 36, 89, 65, 17, 75, 64, 25, 99, 62, 6, 9, 7, 96, 43, 6, 23, 7, 22, 11, 6, 80, 61, 37, 10, 6, 79, 62, 44, 36, 9, 14, 90, 57, 64, 71, 44, 8, 9, 62, 67, 30, 6, 24, 9, 27, 6, 11, 95, 57, 20, 20, 20, 96, 50, 75, 72, 27, 42, 85, 41, 84, 62, 28, 11, 13, 91, 34, 35, 33, 28, 27, 19, 16, 22, 24, 21, 25, 30, 75, 68, 47, 25, 28, 13, 76, 65, 25, 100, 64, 13, 10, 12, 97, 48, 19, 29, 15, 27, 21, 18, 81, 58, 40, 27, 24, 82, 61, 42, 93, 44, 14, 93, 62, 67, 73, 49, 14, 15, 68, 89, 48, 43, 49, 28, 38, 19, 14, 100, 60, 27, 9, 9]};
@@ -129,7 +131,8 @@ const EN=new Map([["MC‑1, de Redline Audioworks", "MC‑1 by Redline Audiowork
 ["No. Un analizador te da una calificación y una lista de tareas, y otra calificación no termina tu master. MC‑1 corrige dentro de tu sesión, muy poco y con límites, y vuelve a medir la canción completa.", "No. An analyzer gives you a score and a to-do list, and another score won’t finish your master. MC‑1 makes the fix inside your session, very lightly and within limits, and measures the whole song again."],
 ["Avísame cuando salga", "Tell me when it’s out"],
 ["Soporte", "Support"],
-["mailto:rec.redline@gmail.com?subject=Av%C3%ADsame%20cuando%20salga%20MC-1", "mailto:rec.redline@gmail.com?subject=Tell%20me%20when%20MC-1%20is%20out"],
+["Aviso de privacidad", "Privacy notice"],
+["privacidad/", "privacy/"],
 ["mailto:rec.redline@gmail.com?subject=Soporte%20MC-1&body=Versi%C3%B3n%20de%20MC-1%3A%0ADAW%3A%0AMac%20o%20Windows%3A%0AFrecuencia%20de%20muestreo%3A%0AQu%C3%A9%20pas%C3%B3%3A%0A", "mailto:rec.redline@gmail.com?subject=MC-1%20support&body=MC-1%20version%3A%0ADAW%3A%0AMac%20or%20Windows%3A%0ASample%20rate%3A%0AWhat%20happened%3A%0A"],
 ["El último 1 % de tu master.", "The last 1% of your master."],
 ["MC‑1 va al final de tu cadena, sobre un master que ya suena bien. Lo compara con su género, corrige solo lo que lo amerita y vuelve a medir el resultado.", "MC‑1 goes at the end of your chain, on a master that already sounds good. It compares it with its genre, corrects only what deserves it, and measures the result again."],
@@ -187,7 +190,14 @@ const EN=new Map([["MC‑1, de Redline Audioworks", "MC‑1 by Redline Audiowork
 ["¿Puedo usar mis propias referencias?", "Can I use my own references?"],
 ["Sí. Con Referencia, MC‑1 aprende de los masters que tú elijas para cada género.", "Yes. With Reference, MC‑1 learns from the masters you choose for each genre."],
 ["MC‑1 está en beta.", "MC‑1 is in beta."],
-["Sale pronto. Escríbenos y te avisamos el día que salga.", "Coming soon. Email us and we’ll tell you the day it’s out."],
+["Sale pronto. Deja tu correo y te avisamos el día que salga.", "Coming soon. Leave your email and we’ll tell you the day it’s out."],
+["Tu correo", "Your email"],
+["Noticias y ofertas de MC‑1. Puedes darte de baja cuando quieras.", "MC‑1 news and offers. Unsubscribe whenever you like."],
+["Enviando…", "Sending…"],
+["Listo. Te escribimos el día que salga.", "Done. We’ll write to you the day it’s out."],
+["Revisa tu correo y confirma para quedar en la lista.", "Check your email and confirm to join the list."],
+["Ese correo no se pudo registrar. Revísalo e inténtalo otra vez.", "That email could not be added. Check it and try again."],
+["No hubo conexión. Inténtalo otra vez o escríbenos.", "No connection. Try again or write to us."],
 ["© 2026 Redline Audioworks. Los nombres de otros productos son de sus dueños.", "© 2026 Redline Audioworks. Other product names belong to their owners."],
 ["Interfaz de MC‑1 con un beat de R&B ya procesado: calificación, Tubo con sus notas, espectro contra el género, etapas del Fine Pass y medidores de salida", "The MC‑1 interface with an R&B beat already processed: score, Tubo with its notes, spectrum against the genre, Fine Pass stages and output meters"],
 ["eafb35dad1.jpg", "b10263641f.jpg"],
@@ -341,9 +351,16 @@ const frame=n=>{requestAnimationFrame(frame);y=calm?scrollY:Math.abs(scrollY-y)<
  if(see($('gen'))&&!calm){belX+=.6+Math.abs(scrollY-py)*.35;const h=belt.scrollWidth/2;belX%=h;belt.style.transform=`translateX(${-belX}px) skewX(${cl((py-scrollY)*.12,-9,9)}deg)`}py=scrollY;
  r=see($('mark'));if(r){const p=calm?1:cl((H-r.top)/(H*.62));$('mark').style.setProperty('--draw',cl(p*1.25));$('mark').style.setProperty('--fill',cl(p*4-3))}};
 
+/* ---- lista de correos (Moonbase) ---- */
+$('avisa').onsubmit=async e=>{e.preventDefault();const say=m=>$('avmsg').textContent=t(m),b=$('avisa').querySelector('button');b.disabled=true;say('Enviando…');
+ try{const r=await fetch('https://redline-audioworks.moonbase.sh/api/customer/communications/subscribe',{method:'POST',credentials:'omit',headers:{'Content-Type':'application/json'},body:JSON.stringify({email:$('correo').value.trim(),newsletter:true,productUpdates:true})});
+  if(r.ok){const j=await r.json().catch(()=>({}));$('avisa').hidden=true;say(j.status==='confirmation_sent'?'Revisa tu correo y confirma para quedar en la lista.':'Listo. Te escribimos el día que salga.')}
+  else say(r.status<500?'Ese correo no se pudo registrar. Revísalo e inténtalo otra vez.':'No hubo conexión. Inténtalo otra vez o escríbenos.')}
+ catch{say('No hubo conexión. Inténtalo otra vez o escríbenos.')}b.disabled=false};
+
 /* ---- idioma ---- */
 const setLang=l=>{if(l!==lang){lang=l;const M=l==='en'?EN:ES,w=document.createTreeWalker(document.documentElement,NodeFilter.SHOW_ALL);
- for(let n;n=w.nextNode();){if(n.nodeType===3){const v=n.data.trim();if(M.has(v))n.data=n.data.replace(v,()=>M.get(v))}else if(n.nodeType===1)for(const a of ['alt','aria-label','src','href'])if(M.has(n.getAttribute(a)))n.setAttribute(a,M.get(n.getAttribute(a)))}
+ for(let n;n=w.nextNode();){if(n.nodeType===3){const v=n.data.trim();if(M.has(v))n.data=n.data.replace(v,()=>M.get(v))}else if(n.nodeType===1)for(const a of ['alt','aria-label','placeholder','src','href'])if(M.has(n.getAttribute(a)))n.setAttribute(a,M.get(n.getAttribute(a)))}
  document.documentElement.lang=l;const b=$('lang'),e=l==='en';b.textContent=e?'ES':'EN';b.lang=e?'es':'en';b.setAttribute('aria-label',e?'Español':'English')}
  ask();label();names();vUI();if(blind)$('bmsg').textContent=t('Ronda {n} de 5. Cambia entre 1 y 2. ¿Cuál tiene MC‑1?').replace('{n}',blind.r.length+1);else if(last!==null)verdict();if(sayI>=0)speak(true);pickFilm()};
 $('lang').onclick=()=>{setLang(lang==='es'?'en':'es');try{localStorage.setItem('mc1-lang',lang)}catch{}};
