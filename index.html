@@ -1,7 +1,9 @@
 <!DOCTYPE html>
 <html lang="es"><head><meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-LaqU8ZFGPAKAYA/8Ec3RVj8HX0edWZ9H+Nw4tjLLWL4=' 'sha256-km3vwd0hsW+9y9y1HLDqCWe2G8nlhcmQj01YK932v9E='; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; media-src 'self'; connect-src 'self' https://redline-audioworks.moonbase.sh; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-LaqU8ZFGPAKAYA/8Ec3RVj8HX0edWZ9H+Nw4tjLLWL4=' 'sha256-3ptoShS4May2AY4f+JjVhQdt8g1ot+pFhB2CfSrzn4A='; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; media-src 'self'; connect-src 'self' https://redline-audioworks.moonbase.sh; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="theme-color" content="#0c0a08"><link rel="icon" href="/icono.png"><link rel="apple-touch-icon" href="/icono.png">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Redline Audioworks"><meta property="og:title" content="MC-1, de Redline Audioworks"><meta property="og:description" content="MC-1 revisa tu master terminado, corrige solo lo que lo amerita y vuelve a medir el resultado. AU y VST3 para Mac, VST3 para Windows."><meta property="og:url" content="https://redlineaudioworks.github.io/"><meta property="og:image" content="https://redlineaudioworks.github.io/vista.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
 <meta name="robots" content="noindex,nofollow">
 <title>MC-1, de Redline Audioworks</title>
 <meta name="description" content="MC-1 revisa tu master terminado, corrige solo lo que lo amerita y vuelve a medir el resultado. AU y VST3 para Mac, VST3 para Windows.">
@@ -54,12 +56,13 @@ kbd{font:700 13px "JetBrains Mono",monospace;border:1px solid #5b4a2c;border-bot
 #steps{list-style:none;margin:30px 0 0;padding:0;display:grid;gap:4px}#steps button{display:block;width:100%;text-align:left;background:none;border:0;border-left:4px solid #b3aa98;color:inherit;padding:10px 0 10px 18px;cursor:pointer;transition:border-color .3s;font-size:17px;line-height:1.5}#steps b{display:block;font-size:24px;line-height:1.2;color:#6a6254;transition:color .3s}#steps span{display:grid;grid-template-rows:0fr;transition:grid-template-rows .5s var(--ease);color:var(--soft)}#steps span em{overflow:hidden;font-style:normal}
 #steps [aria-current=true]{border-color:var(--red)}#steps [aria-current=true] b{color:var(--ink)}#steps [aria-current=true] span{grid-template-rows:1fr}
 
-#faders{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));background:var(--panel);border:1px solid #3a332a;border-radius:0 0 14px 14px;padding:16px 10px 12px;max-width:none}#eq{width:100%;height:270px;background:#0b0906;border-radius:14px 14px 0 0;border:1px solid #3a332a;border-bottom:0}
-#faders label{display:flex;flex-direction:column;align-items:center;gap:8px;font:400 13px "JetBrains Mono",monospace;color:var(--mut)}#faders input{writing-mode:vertical-lr;direction:rtl;width:44px;max-width:100%;height:150px;margin:0;appearance:none;-webkit-appearance:none;background:linear-gradient(#000,#000) 50%/5px 100% no-repeat;cursor:grab;touch-action:none}
-#faders input::-webkit-slider-thumb{-webkit-appearance:none;width:26px;height:26px;border-radius:5px;border:1px solid #000;background:linear-gradient(#0000 45%,var(--amb) 45% 55%,#0000 55%),linear-gradient(#6b645a,#2c2823);box-shadow:0 3px 6px #000}#faders input::-moz-range-thumb{width:26px;height:26px;border-radius:5px;border:1px solid #000;background:linear-gradient(#0000 45%,var(--amb) 45% 55%,#0000 55%),linear-gradient(#6b645a,#2c2823)}
-#ask{font:700 clamp(17px,2.2vw,24px)/1.4 "JetBrains Mono",monospace;color:var(--amb);margin:24px 0 18px;max-width:none}.pre{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+
+
+
+
+.pre{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 .tres{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:44px;margin-top:52px}.tres h3{font-size:26px;margin-bottom:12px;color:var(--amb)}.tres p{color:var(--mut)}#dudas{padding-top:0}
-.nums{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px;margin-top:80px}.nums b{display:block;font:800 clamp(32px,4.6vw,60px)/1 Archivo;font-stretch:100%;color:var(--amb);white-space:nowrap;font-variant-numeric:tabular-nums}.nums p{margin-top:10px;font-size:16px;color:var(--mut)}
+.nums{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px}.nums b{display:block;font:800 clamp(32px,4.6vw,60px)/1 Archivo;font-stretch:100%;color:var(--amb);white-space:nowrap;font-variant-numeric:tabular-nums}.nums p{margin-top:10px;font-size:16px;color:var(--mut)}
 
 #gen{background:#070605;padding:34px 0;overflow:hidden;border-block:1px solid #2b2722}#gen div{display:flex;width:max-content;will-change:transform}#gen span{font:800 clamp(34px,6vw,76px)/1.1 Archivo;font-stretch:120%;padding-right:.55em;color:#0000;-webkit-text-stroke:1.5px #8a6a34;white-space:nowrap}#gen span:nth-child(3n+1){color:var(--amb);-webkit-text-stroke:0}
 
@@ -74,8 +77,8 @@ footer{background:#000;color:var(--mut);font-size:14px;padding:26px 0}
 /* reveal on scroll, only when script runs and motion is welcome */
 .mo .rv{opacity:0;transform:translateY(46px);transition:opacity .9s var(--ease),transform 1.1s var(--ease);transition-delay:calc(var(--i,0)*90ms)}.mo .rv.in{opacity:1;transform:none}
 @media(min-width:861px){header .key{display:none}}
-@media(max-width:860px){section{padding:80px 0}.two,.tres{grid-template-columns:minmax(0,1fr);gap:36px}header nav{display:none!important}header .w{gap:8px}header svg{height:20px}.nums{grid-template-columns:1fr 1fr;margin-top:56px}#dev{border-width:0 6px}
-#trabaja .pin{grid-template-columns:minmax(0,1fr);grid-template-rows:auto minmax(0,1fr) auto;gap:18px;padding:76px 20px 18px}#trabaja .pin>div:first-child{display:contents}#trabaja h2{font-size:30px}#cam{order:1}#steps{order:2;margin:0;min-height:158px;align-content:start}#steps li:not(:has([aria-current=true])){display:none}#faders{padding-inline:2px}#faders label{font-size:11px}#faders input{width:30px}}
+@media(max-width:860px){section{padding:80px 0}.two,.tres{grid-template-columns:minmax(0,1fr);gap:36px}header nav{display:none!important}header .w{gap:8px}header svg{height:20px}.nums{grid-template-columns:1fr 1fr}#dev{border-width:0 6px}
+#trabaja .pin{grid-template-columns:minmax(0,1fr);grid-template-rows:auto minmax(0,1fr) auto;gap:18px;padding:76px 20px 18px}#trabaja .pin>div:first-child{display:contents}#trabaja h2{font-size:30px}#cam{order:1}#steps{order:2;margin:0;min-height:158px;align-content:start}#steps li:not(:has([aria-current=true])){display:none}}
 @media(max-width:430px){.logo span{display:none}.nums{gap:28px 16px}.nums b{font-size:30px}}@media(max-width:380px){#cue span{display:none}}@media(max-width:350px){header .w{padding-inline:14px;gap:6px}header .key{padding:0 7px}}
 header nav{display:flex;gap:22px}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}#cue i,#say::after{animation:none}#video{height:100svh}#inicio{margin-top:0}}
@@ -85,21 +88,20 @@ header nav{display:flex;gap:22px}
 <main>
 <section id="video"><div class="pin"><div id="frame"><video id="film" muted loop playsinline preload="metadata" aria-label="Video de presentación de MC‑1"></video></div><a id="cue" href="#inicio"><i></i><span>Baja</span></a><div id="vctl"><button class="key" id="vplay">Pausa</button><button class="key r led" id="vson" aria-pressed="false">Con sonido</button></div></div></section>
 
-<section class="alu" id="inicio"><div class="w"><h1 class="rv">El último 1 % de tu master.</h1><p class="lead rv" style="font-size:clamp(19px,2vw,24px)">MC‑1 va al final de tu cadena, sobre un master que ya suena bien. Lo compara con su género, corrige solo lo que lo amerita y vuelve a medir el resultado.</p><div class="cta rv"><a class="key r led" href="#escucha">Escuchar antes y después</a><a class="key" href="#trabaja">Ver cómo trabaja</a></div><div id="dev3"><div id="dev"><img src="eafb35dad1.jpg" width="2360" height="1600" alt="Interfaz de MC‑1 con un beat de R&B ya procesado: calificación, Tubo con sus notas, espectro contra el género, etapas del Fine Pass y medidores de salida"></div></div></div></section>
+<section class="alu" id="inicio"><div class="w"><h1 class="rv">El último 1 % de tu master.</h1><p class="lead rv" style="font-size:clamp(19px,2vw,24px)">MC‑1 va al final de tu cadena, sobre un master que ya suena bien. Lo compara con su género, corrige solo lo que lo amerita y vuelve a medir el resultado.</p><div class="cta rv"><a class="key r led" href="#escucha">Escuchar antes y después</a><a class="key" href="#trabaja">Ver cómo trabaja</a></div><div id="dev3"><div id="dev"><img loading="lazy" decoding="async" src="eafb35dad1.jpg" width="2360" height="1600" alt="Interfaz de MC‑1 con un beat de R&B ya procesado: calificación, Tubo con sus notas, espectro contra el género, etapas del Fine Pass y medidores de salida"></div></div></div></section>
 
 <section id="escucha"><div class="w two"><div><h2 class="rv">Mismo nivel. Solo cambia lo que MC‑1 tocó.</h2><p class="lead rv">Es un beat real, a 96 BPM, que ya estaba masterizado. Cambia entre A y B mientras suena. Si te cuesta oír la diferencia, vas bien: MC‑1 no busca que se note el plugin, sino que el master quede en su lugar.</p><p class="fine kb rv"><kbd>A</kbd> <kbd>B</kbd> <span>cambian de versión.</span> <kbd>P</kbd> <span>reproduce y pausa.</span></p></div>
 <div id="ab" class="rv"><canvas id="spec" role="img" aria-label="Espectro en vivo del original y de la versión con MC‑1"></canvas><button id="wave" aria-label="Mover la reproducción"></button><div class="sw"><button class="key" id="a" aria-pressed="false">A · Original</button><button class="key" id="b" aria-pressed="true">B · Con MC‑1</button></div><button class="key r" id="play" style="width:100%">Reproducir</button><div id="blind"><p id="bmsg" aria-live="polite">¿Crees que las distingues? Prueba a ciegas: cinco rondas, sin etiquetas ni gráfica.</p><div id="rounds" aria-hidden="true"></div><div class="sw" id="pick" hidden><button class="key" id="p0">Es la 1</button><button class="key" id="p1">Es la 2</button></div><button class="key" id="bgo">Empezar la prueba a ciegas</button></div></div></div></section>
 
 <section id="dudas"><div class="w"><h2 class="rv">Tres dudas razonables.</h2><div class="tres"><div class="rv"><h3>¿Otro plugin más?</h3><p>Sabemos que sale uno cada día y que muchos sobran. No nos creas: haz la prueba a ciegas. Y cuando MC‑1 no encuentra nada que corregir, haz un null: no queda nada.</p></div><div class="rv"><h3>¿Es como Ozone?</h3><p>No. Con Ozone armas el master. MC‑1 va después, sobre lo que ya terminaste, con Ozone o con lo que uses. No reemplaza tu cadena: la revisa.</p></div><div class="rv"><h3>¿Es otro analizador?</h3><p>No. Un analizador te da una calificación y una lista de tareas, y otra calificación no termina tu master. MC‑1 corrige dentro de tu sesión, muy poco y con límites, y vuelve a medir la canción completa.</p></div></div></div></section>
 
-<section class="alu" id="trabaja"><div class="pin"><div><h2>Mide, corrige y se revisa a sí mismo.</h2><ol id="steps"></ol></div><div id="cam"><div id="lens"><img src="eafb35dad1.jpg" alt=""><div id="ring"></div></div></div></div></section>
+<section class="alu" id="trabaja"><div class="pin"><div><h2>Mide, corrige y se revisa a sí mismo.</h2><ol id="steps"></ol></div><div id="cam"><div id="lens"><img loading="lazy" decoding="async" src="eafb35dad1.jpg" alt=""><div id="ring"></div></div></div></div></section>
 
 <div id="gen"><div aria-hidden="true"></div></div>
 
-<section id="limites"><div class="w"><h2 class="rv">Intenta exagerar.</h2><p class="lead rv">Pide lo que quieras con los faders. La línea roja es lo que pides; la ámbar, lo que los límites del EQ de MC‑1 dejarían pasar.</p><p id="ask" aria-live="polite"></p><canvas id="eq" role="img" aria-label="Curva pedida contra curva permitida"></canvas><div id="faders"></div><div class="pre"><button class="key" data-p="6,5,2,-3,-5,-2,1,4,6,5">Curva de sonrisa</button><button class="key" data-p="6,6,6,6,6,6,6,6,6,6">Todo arriba</button><button class="key" data-p="0,0,0,0,0,0,0,0,0,0">En cero</button></div><p class="fine">Demostración simplificada de los límites. En MC‑1 no dibujas la curva: sale de lo que mide en tu canción.</p>
-<div class="nums"><div class="rv"><b data-n="1.5" data-pre="±" data-suf=" dB">±1.5 dB</b><p>Lo máximo que mueve una banda del EQ. La curva completa tiene un presupuesto de 0.6 dB en promedio.</p></div><div class="rv" style="--i:1"><b>0 dB</b><p>Lo que baja tu volumen. Si una corrección cuesta nivel, lo repone o la reduce.</p></div><div class="rv" style="--i:2"><b data-n="97" data-pre="−" data-suf=" dB">−97 dB</b><p>Distorsión del EQ dinámico en acción, a 44.1 kHz.</p></div><div class="rv" style="--i:3"><b>Bit a bit</b><p>Si no hace falta nada, la salida es idéntica a tu master.</p></div></div></div></section>
+<section id="limites"><div class="w"><div class="nums"><div class="rv"><b data-n="1.5" data-pre="±" data-suf=" dB">±1.5 dB</b><p>Lo máximo que mueve una banda del EQ. La curva completa tiene un presupuesto de 0.6 dB en promedio.</p></div><div class="rv" style="--i:1"><b>0 dB</b><p>Lo que baja tu volumen. Si una corrección cuesta nivel, lo repone o la reduce.</p></div><div class="rv" style="--i:2"><b data-n="97" data-pre="−" data-suf=" dB">−97 dB</b><p>Distorsión del EQ dinámico en acción, a 44.1 kHz.</p></div><div class="rv" style="--i:3"><b>Bit a bit</b><p>Si no hace falta nada, la salida es idéntica a tu master.</p></div></div></div></section>
 
-<section id="tubo"><div class="w two"><canvas id="pet" role="button" tabindex="0" aria-label="Tubo. Tócalo para que diga algo."></canvas><div><h2 class="rv">Tubo escucha contigo.</h2><p class="lead rv">Vive dentro de MC‑1. El líquido azul de su cuerpo es el espectro de tu canción, y lo que dice sale de lo que midió en ella: el momento, la frecuencia y la cantidad.</p><p id="say" aria-live="polite"></p><div class="pre"><button class="key r led" id="tplay">Ponle música</button><button class="key" id="tsay">Pregúntale</button></div><p class="fine">Frases reales de Tubo con el beat de esta página. No usa internet: todo pasa en tu computadora.</p></div></div></section>
+<section id="tubo"><div class="w two"><canvas id="pet" role="button" tabindex="0" aria-label="Tubo. Tócalo para que diga algo."></canvas><div><h2 class="rv">Tubo escucha contigo.</h2><p class="lead rv">Vive dentro de MC‑1. El líquido azul de su cuerpo es el espectro de tu canción, y lo que dice sale de lo que midió en ella: el momento, la frecuencia y la cantidad.</p><p id="say" aria-hidden="true"></p><p id="sayr" class="sr" aria-live="polite"></p><div class="pre"><button class="key r led" id="tplay">Ponle música</button><button class="key" id="tsay">Pregúntale</button></div><p class="fine">Frases reales de Tubo con el beat de esta página. No usa internet: todo pasa en tu computadora.</p></div></div></section>
 
 <section class="no"><div class="w"><h2 class="rv">Lo que MC‑1 no hace.</h2><article><h3>No masteriza por ti</h3><p>Trabaja sobre un master terminado. Si el problema está en la mezcla, te lo dice en vez de taparlo.</p></article><article><h3>No agrega color</h3><p>Sin saturación ni “sonido de la casa”. El carácter es el tuyo.</p></article><article><h3>No procesa por procesar</h3><p>Cada etapa se enciende solo si la medición la justifica. Las demás se quedan apagadas.</p></article></div></section>
 
@@ -186,7 +188,7 @@ const EN=new Map([["MC‑1, de Redline Audioworks", "MC‑1 by Redline Audiowork
 ["¿Y si mi master ya está bien?", "What if my master is already fine?"],
 ["MC‑1 te lo dice y no lo toca. La salida queda idéntica.", "MC‑1 tells you so and leaves it alone. The output stays identical."],
 ["¿Necesita internet?", "Does it need the internet?"],
-["No. El análisis y Tubo trabajan en tu computadora y tu música no sale de ahí.", "No. The analysis and Tubo run on your computer, and your music never leaves it."],
+["Solo para activar tu licencia y comprobarla de vez en cuando. El análisis y Tubo trabajan en tu computadora: tu música no sale de ahí.", "Only to activate your license and check it from time to time. The analysis and Tubo run on your computer: your music never leaves it."],
 ["¿Puedo usar mis propias referencias?", "Can I use my own references?"],
 ["Sí. Con Referencia, MC‑1 aprende de los masters que tú elijas para cada género.", "Yes. With Reference, MC‑1 learns from the masters you choose for each genre."],
 ["MC‑1 está en beta.", "MC‑1 is in beta."],
@@ -218,15 +220,6 @@ const EN=new Map([["MC‑1, de Redline Audioworks", "MC‑1 by Redline Audiowork
 ["5 de 5. Al azar pasa una vez de cada 32: muy buen oído.", "5 out of 5. By chance that happens once in 32 tries: very good ears."],
 ["{n} de 5. Al azar saldrían 2 o 3: a este nivel de finura, no distinguirlas es lo normal.", "{n} out of 5. Chance alone gives 2 or 3: with changes this fine, not telling them apart is normal."],
 ["Gráfica oculta: usa solo el oído", "Graph hidden: use only your ears"],
-["Intenta exagerar.", "Try to overdo it."],
-["Pide lo que quieras con los faders. La línea roja es lo que pides; la ámbar, lo que los límites del EQ de MC‑1 dejarían pasar.", "Ask for anything with the faders. The red line is what you ask for; the amber one, what MC‑1’s EQ limits would let through."],
-["Curva pedida contra curva permitida", "Requested curve against allowed curve"],
-["No pides nada: la salida sería idéntica a tu master.", "You ask for nothing: the output would be identical to your master."],
-["Pides hasta {a} dB. Pasarían {b} dB.", "You ask for up to {a} dB. {b} dB would get through."],
-["Curva de sonrisa", "Smile curve"],
-["Todo arriba", "Everything up"],
-["En cero", "Flat"],
-["Demostración simplificada de los límites. En MC‑1 no dibujas la curva: sale de lo que mide en tu canción.", "A simplified demo of the limits. In MC‑1 you don’t draw the curve: it comes from what it measures in your song."],
 ["Tubo. Tócalo para que diga algo.", "Tubo. Tap it to make it talk."],
 ["Vive dentro de MC‑1. El líquido azul de su cuerpo es el espectro de tu canción, y lo que dice sale de lo que midió en ella: el momento, la frecuencia y la cantidad.", "Tubo lives inside MC‑1. The blue liquid in its body is the spectrum of your song, and what it says comes from what it measured there: the moment, the frequency and the amount."],
 ["Ponle música", "Play it some music"],
@@ -241,7 +234,7 @@ const ES=new Map([...EN].map(([a,b])=>[b,a]));let lang='es';const t=s=>lang==='e
 const AVG=[[-1.4,-0.8,-0.6,0.0,-2.0,-4.0,-3.5,-7.0,-5.7,-6.4,-6.6,-5.9,-7.1,-7.9,-6.0,-9.5,-11.0,-10.4,-10.6,-7.9,-9.2,-11.6,-12.1,-13.9,-13.0,-13.1,-11.6,-12.1,-13.7,-11.1,-13.0,-12.2,-9.0,-10.6,-11.8,-14.1,-13.7,-14.7,-15.9,-16.0,-16.3,-17.5,-20.0,-22.7,-24.1,-26.4,-28.7,-31.3],[-3.1,-2.5,-1.9,-1.3,-2.7,-4.4,-3.8,-7.1,-6.2,-7.0,-7.1,-6.5,-7.6,-8.4,-6.1,-9.6,-10.9,-9.9,-9.8,-6.9,-8.0,-10.3,-11.1,-12.4,-11.4,-11.5,-9.8,-10.5,-12.4,-10.1,-12.3,-11.8,-8.6,-10.2,-11.4,-13.7,-13.3,-14.3,-15.5,-15.7,-15.9,-17.2,-19.7,-22.2,-23.5,-25.6,-27.8,-30.2]];
 
 /* ---- video ---- */
-const film=$('film');let vSrc='',vStop=calm,vSee=true;
+const film=$('film');let vSrc='',vStop=calm||!!navigator.connection?.saveData,vSee=true;
 const pickFilm=()=>{const v=tall.matches,e=lang==='en',s=e?(v?'08d9061971.mp4':'af5588dd9c.mp4'):(v?'b9b1f8cd86.mp4':'dd96633daf.mp4');if(s===vSrc)return;const p=vSrc?film.currentTime:0;vSrc=s;film.poster=e?(v?'6ba037550f.jpg':'ee61492d3a.jpg'):(v?'c10ad2dac7.jpg':'a92ee7fd51.jpg');film.src=s;if(p)film.addEventListener('loadedmetadata',()=>film.currentTime=p,{once:true});if(!vStop&&vSee)film.play().catch(()=>{})};
 const vUI=()=>{$('vplay').textContent=t(film.paused?'Reproducir':'Pausa');$('vson').textContent=t(film.muted?'Con sonido':'Sin sonido');$('vson').setAttribute('aria-pressed',!film.muted)};
 const vToggle=()=>{if(film.paused){vStop=false;film.play().catch(()=>{})}else{vStop=true;film.pause()}};
@@ -253,7 +246,7 @@ new IntersectionObserver(([e])=>{vSee=e.isIntersecting;if(!vSee)film.pause();els
 /* ---- A/B ---- */
 $('wave').innerHTML=D.wave.map(v=>`<i style="height:${v}%"></i>`).join('');
 const bars=[...$('wave').children],btns=[$('play'),$('tplay')];let ctx,buf,src,g=[],an=[],fd,at=0,t0=0,on=false,pick=1,loading,blind=null;
-const load=()=>loading||=(async()=>{ctx=new AudioContext();an=[0,1].map(()=>{const a=ctx.createAnalyser();a.fftSize=4096;a.smoothingTimeConstant=.72;return a});fd=new Float32Array(2048);buf=await Promise.all(['a4c87c47b1.wav','60ffbe7a31.wav'].map(async f=>{const r=await fetch(f);if(!r.ok)throw Error(f);return ctx.decodeAudioData(await r.arrayBuffer())}))})();
+const load=()=>loading||=(async()=>{ctx=new AudioContext();an=[0,1].map(()=>{const a=ctx.createAnalyser();a.fftSize=4096;a.smoothingTimeConstant=.72;return a});fd=new Float32Array(2048);buf=await Promise.all(['f657f4692f.flac','c22d90405b.flac'].map(async f=>{const r=await fetch(f);if(!r.ok)throw Error(f);return ctx.decodeAudioData(await r.arrayBuffer())}))})();
 const label=()=>{$('play').textContent=t(on?'Pausa':'Reproducir');$('tplay').textContent=t(on?'Quítale la música':'Ponle música');$('tplay').setAttribute('aria-pressed',on)};
 const now=()=>on?at+Math.max(0,ctx.currentTime-t0):at,paint=s=>{const k=s/30*bars.length;bars.forEach((b,i)=>b.classList.toggle('on',i<k))};
 const stop=()=>{if(src)for(const s of src){s.onended=null;s.stop()}src=null;on=false;label()};
@@ -262,7 +255,9 @@ const toggle=async()=>{if(on){at=now();stop();return}try{btns.forEach(b=>b.textC
 const ab=i=>{pick=i;const s=blind?blind.map[0]===i?0:1:i;$('a').setAttribute('aria-pressed',s===0);$('b').setAttribute('aria-pressed',s===1);g.forEach((x,k)=>x.gain.setTargetAtTime(+(k===i),ctx.currentTime,.008))};
 const side=s=>ab(blind?blind.map[s]:s);
 $('a').onclick=()=>side(0);$('b').onclick=()=>side(1);btns.forEach(b=>b.onclick=toggle);
-$('wave').onclick=e=>{if(e.detail===0)return;const r=$('wave').getBoundingClientRect(),was=on;at=now();if(was)stop();at=cl((e.clientX-r.left)/r.width*30,0,29.5);paint(at);if(was)start()};
+const seek=s=>{const was=on;at=now();if(was)stop();at=cl(s,0,29.5);paint(at);if(was)start()};
+$('wave').onclick=e=>{if(e.detail===0)return;const r=$('wave').getBoundingClientRect();seek((e.clientX-r.left)/r.width*30)};
+$('wave').onkeydown=e=>{const d={ArrowLeft:-2,ArrowRight:2}[e.key];if(d){e.preventDefault();seek(now()+d)}};
 addEventListener('keydown',e=>{if(e.metaKey||e.ctrlKey||e.altKey||e.target.closest('input'))return;const k=e.key.toLowerCase();if(k==='a')side(0);else if(k==='b')side(1);else if(k==='p')toggle()});
 // a ciegas: en cada ronda, 1 y 2 son A y B en orden al azar
 const names=()=>{$('a').textContent=blind?'1':t('A · Original');$('b').textContent=blind?'2':t('B · Con MC‑1')};
@@ -291,17 +286,6 @@ const camera=p=>{const c=$('cam'),W=c.clientWidth,H=c.clientHeight,q=cl(p)*4,i=M
  $('lens').style.transform=`translate(${W/2-mix(a[0],b[0],k)*s}px,${H/2-mix(a[1],b[1],k)*s}px) scale(${s})`;const r=SHOTS[i].map((v,n)=>mix(v,SHOTS[i+1][n],k)),R=$('ring').style;R.left=r[0]+'px';R.top=r[1]+'px';R.width=r[2]+'px';R.height=r[3]+'px';R.opacity=cl(q*1.6-.4);
  const n=Math.max(0,Math.min(3,i+(k>.5?1:0)-1));if(n!==step){step=n;sb.forEach((b,j)=>b.setAttribute('aria-current',j===n))}};
 
-/* ---- exagera ---- */
-const FQ=['32','63','125','250','500','1k','2k','4k','8k','16k'],want=[6,5,2,-3,-5,-2,1,4,6,5],shown=want.map(()=>0),shownW=want.map(()=>0);
-$('faders').innerHTML=FQ.map((f,i)=>`<label><input type="range" min="-6" max="6" step="0.1" value="${want[i]}" aria-label="${f} Hz">${f}</label>`).join('');
-const fad=$$('#faders input'),rms=v=>Math.sqrt(v.reduce((s,x)=>s+x*x,0)/v.length);
-const allow=v=>{const c=v.map(x=>cl(x,-1.5,1.5)),k=Math.min(1,.6/(rms(c)||1));return c.map(x=>x*k)},big=v=>v.reduce((a,x)=>Math.abs(x)>Math.abs(a)?x:a,0),sg=x=>(x<-.04?'−':x>.04?'+':'')+Math.abs(x).toFixed(1);
-const ask=()=>{const a=big(want),b=big(allow(want));$('ask').textContent=Math.abs(a)<.05?t('No pides nada: la salida sería idéntica a tu master.'):t('Pides hasta {a} dB. Pasarían {b} dB.').replace('{a}',sg(a)).replace('{b}',sg(b))};
-fad.forEach((f,i)=>f.oninput=()=>{want[i]=+f.value;ask()});$$('[data-p]').forEach(b=>b.onclick=()=>{b.dataset.p.split(',').forEach((v,i)=>{want[i]=+v;fad[i].value=v});ask()});
-const drawEq=()=>{const al=allow(want),k=calm?1:.16;let mv=0;want.forEach((v,i)=>{shownW[i]=mix(shownW[i],v,k*1.6>1?1:k*1.6);shown[i]=mix(shown[i],al[i],k)});const[x,w,h]=fit($('eq')),Y=v=>h/2-v/6.6*h/2,X=i=>(i+.5)/10*w;x.font='13px "JetBrains Mono",monospace';
- x.fillStyle='#8fd35f1c';x.fillRect(0,Y(1.5),w,Y(-1.5)-Y(1.5));for(const v of[-6,-3,0,3,6]){x.strokeStyle=v?'#2a2013':'#5b4a2c';x.beginPath();x.moveTo(0,Y(v));x.lineTo(w,Y(v));x.stroke();x.fillStyle='#a58a55';x.fillText((v>0?'+':v<0?'−':'')+Math.abs(v),6,Y(v)+(v===6?14:-5))}x.fillStyle='#8fd35f';x.textAlign='right';x.fillText('±1.5 dB',w-8,Y(1.5)-6);
- const P=s=>[[0,Y(s[0])],...s.map((v,i)=>[X(i),Y(v)]),[w,Y(s[9])]];curve(x,P(shownW));x.setLineDash([6,6]);x.strokeStyle='#ff4a2e';x.lineWidth=2;x.stroke();x.setLineDash([]);curve(x,P(shown));x.strokeStyle='#ffb23f';x.lineWidth=4;x.shadowColor='#ffb23f';x.shadowBlur=14;x.stroke();x.shadowBlur=0};
-
 /* ---- Tubo: 40x34 pixeles, como en el plugin ---- */
 const pet=(()=>{const cv=$('pet'),W=40,H=34,A='#ffb43a',Dk='#7a5418',Wh='#fff4d6',Cy='#7fe3ff',R=Math.random,buf=document.createElement('canvas'),out=document.createElement('canvas');buf.width=out.width=W;buf.height=out.height=H;cv.style.aspectRatio='40/34';const b=buf.getContext('2d',{willReadFrequently:true}),o=out.getContext('2d'),col=new Float32Array(12),hs=Array.from({length:W*H},R),ang=hs.map(()=>R()*6.283);
  let born=1e15,lx=0,ly=0,look=[0,0],next=0,sh=0,blink=2000,shut=0,mv=-1e9,mx=0,my=0,jump=-1e9,beat=0,slow=-20,bt=0,sd=1,poke=0,pt=0,talk=0;
@@ -326,12 +310,12 @@ const pet=(()=>{const cv=$('pet'),W=40,H=34,A='#ffb43a',Dk='#7a5418',Wh='#fff4d6
   let s=buf;const as=(n-born)/1300;if(as<1&&!calm){const I=b.getImageData(0,0,W,H).data;o.clearRect(0,0,W,H);if(as>=0)for(let i=0;i<W*H;i++){const a=I[i*4+3];if(!a)continue;const k=cl(as*1.9-hs[i]*.9),f=(1-k)**3*(8+hs[i]*16),x=Math.round(i%W+Math.cos(ang[i])*f),y=Math.round(Math.floor(i/W)+Math.sin(ang[i])*f);o.fillStyle=k<.98?`rgba(127,227,255,${(.25+.75*k)*a/255})`:`rgba(${I[i*4]},${I[i*4+1]},${I[i*4+2]},${a/255})`;o.fillRect(x,y,1,1)}s=out}
   const x=cv.getContext('2d');x.clearRect(0,0,cw,ch);x.imageSmoothingEnabled=false;x.drawImage(s,0,0,cw,ch)};
  return{draw,talk:ms=>talk=performance.now()+ms}})();
-let sayI=-1,typing;const speak=(same)=>{if(!same)sayI=(sayI+1)%D.say.length;const s=t(D.say[Math.max(0,sayI)]),e=$('say');clearInterval(typing);if(calm){e.textContent=s;return}let n=0;pet.talk(s.length*28);e.textContent='';typing=setInterval(()=>{e.textContent=s.slice(0,++n);if(n>=s.length)clearInterval(typing)},28)};
+let sayI=-1,typing;const speak=(same)=>{if(!same)sayI=(sayI+1)%D.say.length;const s=t(D.say[Math.max(0,sayI)]),e=$('say');clearInterval(typing);$('sayr').textContent=s;if(calm){e.textContent=s;return}let n=0;pet.talk(s.length*28);e.textContent='';typing=setInterval(()=>{e.textContent=s.slice(0,++n);if(n>=s.length)clearInterval(typing)},28)};
 $('tsay').onclick=()=>speak();new IntersectionObserver((e,o)=>{if(e[0].isIntersecting){speak();o.disconnect()}},{threshold:.6}).observe($('say'));
 
 /* ---- textos en tabla, géneros ---- */
 $('tab').innerHTML=[['Formatos','AU y VST3 en Mac. VST3 en Windows.'],['Sistema','macOS 11 o más nuevo. Windows 10 u 11 de 64 bits.'],['Frecuencias','44.1 a 192 kHz'],['Latencia','93 a 110 ms; tu DAW la compensa solo'],['CPU','Menos de 2 % de un núcleo de Apple Silicon a 44.1 kHz'],['Idiomas','Español e inglés']].map(r=>`<tr><td>${r[0]}</td><td>${r[1]}</td></tr>`).join('');
-$('faq').innerHTML=[['¿Dónde lo pongo?','Al final de todo, en el master, después de tu limitador.'],['¿No es mala idea poner algo después del limitador?','Casi siempre sí: un EQ ahí mueve los picos y el nivel. Por eso MC‑1 no es otra etapa de mastering, sino la última revisión antes de imprimir. Si corrige algo, cuida el techo y el nivel, y vuelve a medir la canción completa. Si no puede hacerlo sin limitar de más, corrige menos o no la toca. También puedes usarlo solo para saber qué encontró y arreglarlo tú en tu cadena.'],['¿Reemplaza a quien masteriza?','No. Es la última revisión antes de publicar, con más resolución de la que da una escucha cansada.'],['¿Y si mi master ya está bien?','MC‑1 te lo dice y no lo toca. La salida queda idéntica.'],['¿Necesita internet?','No. El análisis y Tubo trabajan en tu computadora y tu música no sale de ahí.'],['¿Puedo usar mis propias referencias?','Sí. Con Referencia, MC‑1 aprende de los masters que tú elijas para cada género.']].map(r=>`<details><summary>${r[0]}</summary><p>${r[1]}</p></details>`).join('');
+$('faq').innerHTML=[['¿Dónde lo pongo?','Al final de todo, en el master, después de tu limitador.'],['¿No es mala idea poner algo después del limitador?','Casi siempre sí: un EQ ahí mueve los picos y el nivel. Por eso MC‑1 no es otra etapa de mastering, sino la última revisión antes de imprimir. Si corrige algo, cuida el techo y el nivel, y vuelve a medir la canción completa. Si no puede hacerlo sin limitar de más, corrige menos o no la toca. También puedes usarlo solo para saber qué encontró y arreglarlo tú en tu cadena.'],['¿Reemplaza a quien masteriza?','No. Es la última revisión antes de publicar, con más resolución de la que da una escucha cansada.'],['¿Y si mi master ya está bien?','MC‑1 te lo dice y no lo toca. La salida queda idéntica.'],['¿Necesita internet?','Solo para activar tu licencia y comprobarla de vez en cuando. El análisis y Tubo trabajan en tu computadora: tu música no sale de ahí.'],['¿Puedo usar mis propias referencias?','Sí. Con Referencia, MC‑1 aprende de los masters que tú elijas para cada género.']].map(r=>`<details><summary>${r[0]}</summary><p>${r[1]}</p></details>`).join('');
 const belt=$('gen').firstElementChild,GN=['Pop','Hip-hop','R&B','Latin','Electrónica','Dance-pop','House','Techno','Drum & bass','Dubstep','Trance','Rock','Metal','Indie','Funk','Reggae','Acústico','Lo-fi'];for(let k=0;k<2;k++)for(const s of GN){const e=document.createElement('span');e.textContent=s;belt.append(e)}
 
 /* ---- aparecer y contar ---- */
@@ -347,7 +331,7 @@ const frame=n=>{requestAnimationFrame(frame);y=calm?scrollY:Math.abs(scrollY-y)<
  if(!calm&&see($('video'))){const p=cl(y/H);$('frame').style.transform=`scale(${1-p*.22}) translateY(${-p*7}%)`;$('frame').style.borderRadius=p*40+'px';$('frame').style.opacity=1-p*.55;$('cue').style.opacity=1-p*3}
  let r=see($('dev3'));if(r&&!calm){const p=smooth(cl((H-r.top+off)/(H*.85)));cx=mix(cx,tx,.08);cy=mix(cy,ty,.08);$('dev').style.transform=`rotateX(${(1-p)*42-cy*5}deg) rotateY(${cx*7}deg) scale(${.84+p*.16})`;$('dev').style.setProperty('--gl',p*70+20+cx*60+'%')}
  r=see($('trabaja'));if(r)camera((-r.top+off)/(r.height-H));
- const music=on||see($('ab'))||see($('pet'));if(music)read();if(on)paint(now());if(see($('spec')))drawSpec();if(see($('pet')))pet.draw(n);if(see($('eq')))drawEq();
+ const music=on||see($('ab'))||see($('pet'));if(music)read();if(on)paint(now());if(see($('spec')))drawSpec();if(see($('pet')))pet.draw(n);
  if(see($('gen'))&&!calm){belX+=.6+Math.abs(scrollY-py)*.35;const h=belt.scrollWidth/2;belX%=h;belt.style.transform=`translateX(${-belX}px) skewX(${cl((py-scrollY)*.12,-9,9)}deg)`}py=scrollY;
  r=see($('mark'));if(r){const p=calm?1:cl((H-r.top)/(H*.62));$('mark').style.setProperty('--draw',cl(p*1.25));$('mark').style.setProperty('--fill',cl(p*4-3))}};
 
@@ -362,7 +346,7 @@ $('avisa').onsubmit=async e=>{e.preventDefault();const say=m=>$('avmsg').textCon
 const setLang=l=>{if(l!==lang){lang=l;const M=l==='en'?EN:ES,w=document.createTreeWalker(document.documentElement,NodeFilter.SHOW_ALL);
  for(let n;n=w.nextNode();){if(n.nodeType===3){const v=n.data.trim();if(M.has(v))n.data=n.data.replace(v,()=>M.get(v))}else if(n.nodeType===1)for(const a of ['alt','aria-label','placeholder','src','href'])if(M.has(n.getAttribute(a)))n.setAttribute(a,M.get(n.getAttribute(a)))}
  document.documentElement.lang=l;const b=$('lang'),e=l==='en';b.textContent=e?'ES':'EN';b.lang=e?'es':'en';b.setAttribute('aria-label',e?'Español':'English')}
- ask();label();names();vUI();if(blind)$('bmsg').textContent=t('Ronda {n} de 5. Cambia entre 1 y 2. ¿Cuál tiene MC‑1?').replace('{n}',blind.r.length+1);else if(last!==null)verdict();if(sayI>=0)speak(true);pickFilm()};
+ label();names();vUI();if(blind)$('bmsg').textContent=t('Ronda {n} de 5. Cambia entre 1 y 2. ¿Cuál tiene MC‑1?').replace('{n}',blind.r.length+1);else if(last!==null)verdict();if(sayI>=0)speak(true);pickFilm()};
 $('lang').onclick=()=>{setLang(lang==='es'?'en':'es');try{localStorage.setItem('mc1-lang',lang)}catch{}};
 const byHash=()=>{const h=location.hash.slice(1);if(h==='en'||h==='es'){setLang(h);return true}};addEventListener('hashchange',byHash);
 if(!byHash()){let l;try{l=localStorage.getItem('mc1-lang')}catch{}setLang(l==='es'||l==='en'?l:/^es/i.test(navigator.language)?'es':'en')}
