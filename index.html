@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="es"><head><meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-LaqU8ZFGPAKAYA/8Ec3RVj8HX0edWZ9H+Nw4tjLLWL4=' 'sha256-3ptoShS4May2AY4f+JjVhQdt8g1ot+pFhB2CfSrzn4A='; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; media-src 'self'; connect-src 'self' https://redline-audioworks.moonbase.sh; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-LaqU8ZFGPAKAYA/8Ec3RVj8HX0edWZ9H+Nw4tjLLWL4=' 'sha256-anTZl04afSm4LVMPxb9TfrloaTV5eoVK5E6ogWc9yJk='; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; media-src 'self'; connect-src 'self' https://redline-audioworks.moonbase.sh; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="theme-color" content="#0c0a08"><link rel="icon" href="/icono.png"><link rel="apple-touch-icon" href="/icono.png">
 <meta property="og:type" content="website"><meta property="og:site_name" content="Redline Audioworks"><meta property="og:title" content="MC-1, de Redline Audioworks"><meta property="og:description" content="MC-1 revisa tu master terminado, corrige solo lo que lo amerita y vuelve a medir el resultado. AU y VST3 para Mac, VST3 para Windows."><meta property="og:url" content="https://redlineaudioworks.github.io/"><meta property="og:image" content="https://redlineaudioworks.github.io/vista.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
@@ -60,7 +60,7 @@ kbd{font:700 13px "JetBrains Mono",monospace;border:1px solid #5b4a2c;border-bot
 
 
 
-.pre{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 .tres{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:44px;margin-top:52px}.tres h3{font-size:26px;margin-bottom:12px;color:var(--amb)}.tres p{color:var(--mut)}#dudas{padding-top:0}
 .nums{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px}.nums b{display:block;font:800 clamp(32px,4.6vw,60px)/1 Archivo;font-stretch:100%;color:var(--amb);white-space:nowrap;font-variant-numeric:tabular-nums}.nums p{margin-top:10px;font-size:16px;color:var(--mut)}
 
@@ -101,7 +101,7 @@ header nav{display:flex;gap:22px}
 
 <section id="limites"><div class="w"><div class="nums"><div class="rv"><b data-n="1.5" data-pre="±" data-suf=" dB">±1.5 dB</b><p>Lo máximo que mueve una banda del EQ. La curva completa tiene un presupuesto de 0.6 dB en promedio.</p></div><div class="rv" style="--i:1"><b>0 dB</b><p>Lo que baja tu volumen. Si una corrección cuesta nivel, lo repone o la reduce.</p></div><div class="rv" style="--i:2"><b data-n="97" data-pre="−" data-suf=" dB">−97 dB</b><p>Distorsión del EQ dinámico en acción, a 44.1 kHz.</p></div><div class="rv" style="--i:3"><b>Bit a bit</b><p>Si no hace falta nada, la salida es idéntica a tu master.</p></div></div></div></section>
 
-<section id="tubo"><div class="w two"><canvas id="pet" role="button" tabindex="0" aria-label="Tubo. Tócalo para que diga algo."></canvas><div><h2 class="rv">Tubo escucha contigo.</h2><p class="lead rv">Vive dentro de MC‑1. El líquido azul de su cuerpo es el espectro de tu canción, y lo que dice sale de lo que midió en ella: el momento, la frecuencia y la cantidad.</p><p id="say" aria-hidden="true"></p><p id="sayr" class="sr" aria-live="polite"></p><div class="pre"><button class="key r led" id="tplay">Ponle música</button><button class="key" id="tsay">Pregúntale</button></div><p class="fine">Frases reales de Tubo con el beat de esta página. No usa internet: todo pasa en tu computadora.</p></div></div></section>
+<section id="tubo"><div class="w two"><canvas id="pet" role="button" tabindex="0" aria-label="Tubo. Tócalo para que diga algo."></canvas><div><h2 class="rv">Tubo vive en MC‑1.</h2><p class="lead rv">Es una criatura digital. Escucha la canción contigo, su cuerpo se llena con lo que suena y te cuenta lo que le llamó la atención. A veces solo se te queda viendo. Y si no tiene nada que decir, se calla.</p><p id="say" aria-hidden="true"></p><p id="sayr" class="sr" aria-live="polite"></p><p class="fine">Tócalo. Lo que te dice lo oyó en el beat de esta página.</p></div></div></section>
 
 <section class="no"><div class="w"><h2 class="rv">Lo que MC‑1 no hace.</h2><article><h3>No masteriza por ti</h3><p>Trabaja sobre un master terminado. Si el problema está en la mezcla, te lo dice en vez de taparlo.</p></article><article><h3>No agrega color</h3><p>Sin saturación ni “sonido de la casa”. El carácter es el tuyo.</p></article><article><h3>No procesa por procesar</h3><p>Cada etapa se enciende solo si la medición la justifica. Las demás se quedan apagadas.</p></article></div></section>
 
@@ -161,7 +161,7 @@ const EN=new Map([["MC‑1, de Redline Audioworks", "MC‑1 by Redline Audiowork
 ["Distorsión del EQ dinámico en acción, a 44.1 kHz.", "Distortion of the dynamic EQ at work, at 44.1 kHz."],
 ["Bit a bit", "Bit for bit"],
 ["Si no hace falta nada, la salida es idéntica a tu master.", "If nothing is needed, the output is identical to your master."],
-["Tubo escucha contigo.", "Tubo listens with you."],
+["Tubo vive en MC‑1.", "Tubo lives in MC‑1."],
 ["Lo que MC‑1 no hace.", "What MC‑1 does not do."],
 ["No masteriza por ti", "It does not master for you"],
 ["Trabaja sobre un master terminado. Si el problema está en la mezcla, te lo dice en vez de taparlo.", "It works on a finished master. If the problem is in the mix, it tells you instead of covering it up."],
@@ -221,11 +221,8 @@ const EN=new Map([["MC‑1, de Redline Audioworks", "MC‑1 by Redline Audiowork
 ["{n} de 5. Al azar saldrían 2 o 3: a este nivel de finura, no distinguirlas es lo normal.", "{n} out of 5. Chance alone gives 2 or 3: with changes this fine, not telling them apart is normal."],
 ["Gráfica oculta: usa solo el oído", "Graph hidden: use only your ears"],
 ["Tubo. Tócalo para que diga algo.", "Tubo. Tap it to make it talk."],
-["Vive dentro de MC‑1. El líquido azul de su cuerpo es el espectro de tu canción, y lo que dice sale de lo que midió en ella: el momento, la frecuencia y la cantidad.", "Tubo lives inside MC‑1. The blue liquid in its body is the spectrum of your song, and what it says comes from what it measured there: the moment, the frequency and the amount."],
-["Ponle música", "Play it some music"],
-["Quítale la música", "Stop the music"],
-["Pregúntale", "Ask it"],
-["Frases reales de Tubo con el beat de esta página. No usa internet: todo pasa en tu computadora.", "Real lines from Tubo with the beat on this page. It does not use the internet: everything happens on your computer."],
+["Es una criatura digital. Escucha la canción contigo, su cuerpo se llena con lo que suena y te cuenta lo que le llamó la atención. A veces solo se te queda viendo. Y si no tiene nada que decir, se calla.", "It’s a digital creature. It listens to the song with you, its body fills with whatever is playing, and it tells you what caught its attention. Sometimes it just stares at you. And if it has nothing to say, it stays quiet."],
+["Tócalo. Lo que te dice lo oyó en el beat de esta página.", "Tap it. What it tells you is what it heard in the beat on this page."],
 ["Electrónica", "Electronic"],
 ["Acústico", "Acoustic"]]);
 D.say.forEach((s,i)=>EN.set(s,["I would start here: 3.6 dB too much at 30 Hz. Nothing is louder than 1:15 (chorus).", "Look for the air at 1:05 (verse). It never gets that high again. 3.6 dB too much at 30 Hz. That goes first.", "At 0:08 (verse) it opens: 8.6 dB at once. What weighs the most: 3.6 dB too much at 30 Hz."][i]));
@@ -245,9 +242,9 @@ new IntersectionObserver(([e])=>{vSee=e.isIntersecting;if(!vSee)film.pause();els
 
 /* ---- A/B ---- */
 $('wave').innerHTML=D.wave.map(v=>`<i style="height:${v}%"></i>`).join('');
-const bars=[...$('wave').children],btns=[$('play'),$('tplay')];let ctx,buf,src,g=[],an=[],fd,at=0,t0=0,on=false,pick=1,loading,blind=null;
+const bars=[...$('wave').children],btns=[$('play')];let ctx,buf,src,g=[],an=[],fd,at=0,t0=0,on=false,pick=1,loading,blind=null;
 const load=()=>loading||=(async()=>{ctx=new AudioContext();an=[0,1].map(()=>{const a=ctx.createAnalyser();a.fftSize=4096;a.smoothingTimeConstant=.72;return a});fd=new Float32Array(2048);buf=await Promise.all(['f657f4692f.flac','c22d90405b.flac'].map(async f=>{const r=await fetch(f);if(!r.ok)throw Error(f);return ctx.decodeAudioData(await r.arrayBuffer())}))})();
-const label=()=>{$('play').textContent=t(on?'Pausa':'Reproducir');$('tplay').textContent=t(on?'Quítale la música':'Ponle música');$('tplay').setAttribute('aria-pressed',on)};
+const label=()=>{$('play').textContent=t(on?'Pausa':'Reproducir');};
 const now=()=>on?at+Math.max(0,ctx.currentTime-t0):at,paint=s=>{const k=s/30*bars.length;bars.forEach((b,i)=>b.classList.toggle('on',i<k))};
 const stop=()=>{if(src)for(const s of src){s.onended=null;s.stop()}src=null;on=false;label()};
 const start=()=>{film.muted=true;t0=ctx.currentTime+.03;src=buf.map((b,i)=>{const s=ctx.createBufferSource();s.buffer=b;g[i]=ctx.createGain();g[i].gain.value=+(i===pick);s.connect(an[i]);s.connect(g[i]).connect(ctx.destination);s.start(t0,at);return s});src[0].onended=()=>{stop();at=0;paint(0);if(blind)start()};on=true;label()};
@@ -311,7 +308,7 @@ const pet=(()=>{const cv=$('pet'),W=40,H=34,A='#ffb43a',Dk='#7a5418',Wh='#fff4d6
   const x=cv.getContext('2d');x.clearRect(0,0,cw,ch);x.imageSmoothingEnabled=false;x.drawImage(s,0,0,cw,ch)};
  return{draw,talk:ms=>talk=performance.now()+ms}})();
 let sayI=-1,typing;const speak=(same)=>{if(!same)sayI=(sayI+1)%D.say.length;const s=t(D.say[Math.max(0,sayI)]),e=$('say');clearInterval(typing);$('sayr').textContent=s;if(calm){e.textContent=s;return}let n=0;pet.talk(s.length*28);e.textContent='';typing=setInterval(()=>{e.textContent=s.slice(0,++n);if(n>=s.length)clearInterval(typing)},28)};
-$('tsay').onclick=()=>speak();new IntersectionObserver((e,o)=>{if(e[0].isIntersecting){speak();o.disconnect()}},{threshold:.6}).observe($('say'));
+new IntersectionObserver((e,o)=>{if(e[0].isIntersecting){speak();o.disconnect()}},{threshold:.6}).observe($('say'));
 
 /* ---- textos en tabla, géneros ---- */
 $('tab').innerHTML=[['Formatos','AU y VST3 en Mac. VST3 en Windows.'],['Sistema','macOS 11 o más nuevo. Windows 10 u 11 de 64 bits.'],['Frecuencias','44.1 a 192 kHz'],['Latencia','93 a 110 ms; tu DAW la compensa solo'],['CPU','Menos de 2 % de un núcleo de Apple Silicon a 44.1 kHz'],['Idiomas','Español e inglés']].map(r=>`<tr><td>${r[0]}</td><td>${r[1]}</td></tr>`).join('');
